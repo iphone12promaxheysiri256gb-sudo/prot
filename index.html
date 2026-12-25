@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>100 Reasons I Love You ♡</title>
+<style>
+:root{--pink:#ff6fae;--deep:#a82f69;--soft:#fff0f6;--cream:#fffafd;--ink:#65334d}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:radial-gradient(circle at 10% 10%,#ffe0ee 0,transparent 28%),radial-gradient(circle at 90% 30%,#ffd3e6 0,transparent 25%),linear-gradient(135deg,#fff8fb,#ffeaf3);overflow-x:hidden}
+.hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.heart{position:absolute;bottom:-40px;color:#f58ab7;opacity:.35;animation:floatUp linear infinite}
+@keyframes floatUp{to{transform:translateY(-115vh) rotate(35deg);opacity:0}}
+main{position:relative;z-index:1}
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:50px 22px}
+.hero-card{max-width:760px;padding:clamp(28px,6vw,62px);border:1px solid #ffc5dc;background:#ffffffc9;backdrop-filter:blur(8px);border-radius:34px;box-shadow:0 18px 60px #b94b7b20;position:relative}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;color:#c35a89;font:600 11px Arial,sans-serif}
+h1{font-size:clamp(42px,8vw,76px);line-height:1.02;color:var(--deep);margin:18px 0}
+.script{font-style:italic;color:#d34d8a;font-size:clamp(20px,3vw,27px)}
+.hero p{font-size:18px;line-height:1.8;max-width:590px;margin:20px auto}
+.flower{font-size:36px;display:block;margin:8px}
+button{border:0;border-radius:999px;background:linear-gradient(120deg,#ff75ad,#d94d8c);color:white;padding:15px 27px;font-size:15px;letter-spacing:.04em;cursor:pointer;box-shadow:0 9px 24px #dc5b9338;transition:.2s}
+button:hover{transform:translateY(-3px);box-shadow:0 13px 28px #dc5b9350}
+.small{font:12px Arial,sans-serif;color:#a76b85;margin-top:16px}
+section{padding:75px 20px}
+.section-inner{max-width:1000px;margin:auto}
+.section-title{text-align:center;color:var(--deep);font-size:clamp(32px,5vw,48px);margin:0 0 12px}
+.subtitle{text-align:center;line-height:1.7;color:#936078;max-width:650px;margin:0 auto 34px}
+.promise{max-width:800px;margin:0 auto 55px;background:#fff9fc;border:1px solid #ffd0e2;border-radius:26px;padding:30px;text-align:center;box-shadow:0 12px 35px #a9447012;line-height:1.9;font-size:18px}
+.promise strong{color:#bf3e7b}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.reason{background:#ffffffd9;border:1px solid #ffd2e3;border-radius:18px;padding:19px 18px;min-height:104px;box-shadow:0 5px 18px #a944700c;display:flex;gap:13px;align-items:flex-start;transition:transform .2s,box-shadow .2s}
+.reason:hover{transform:translateY(-4px);box-shadow:0 12px 25px #a9447018}
+.num{flex:0 0 30px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:#ffe0ed;color:#bb427b;font:700 13px Arial,sans-serif}
+.reason span:last-child{line-height:1.55}
+.end{text-align:center;padding:75px 20px 100px}
+.end-card{max-width:700px;margin:auto;padding:40px 25px;border-radius:30px;background:#fff9fc;border:1px solid #ffd0e2;box-shadow:0 15px 40px #a9447014}
+.end h2{font-size:clamp(32px,5vw,48px);color:var(--deep);margin:10px}
+.end p{line-height:1.85;font-size:18px}
+.signature{font-style:italic;color:#d34d8a;font-size:23px}
+footer{text-align:center;padding:20px;color:#b67b95;font:12px Arial,sans-serif}
+@media(max-width:520px){.hero-card{border-radius:25px}.promise{padding:23px;font-size:16px}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="hearts" id="hearts"></div>
+<main>
+<section class="hero">
+ <div class="hero-card">
+  <span class="flower">🌷</span>
+  <div class="eyebrow">a little page made just for Aditi, from your Naitik ♡</div>
+  <h1>Hey, my<br>beautiful wife ♡</h1>
+  <div class="script">My everything. My home. My favourite forever.</div>
+  <p>Before you scroll, remember one thing, sannuuu: you never have to be perfect, cheerful, or have everything figured out to be loved. I love you on your loud days, quiet days, silly days and every day in between.</p>
+  <p>So I made you a tiny corner of the internet with <strong>100 reasons</strong> why you are so special to me. And honestly, even 100 isn't enough.</p>
+  <button onclick="document.getElementById('reasons').scrollIntoView({behavior:'smooth'})">Open your 100 reasons ♡</button>
+  <div class="small">made with a whole lot of love, just for you</div>
+ </div>
+</section>
+<section id="reasons">
+ <div class="section-inner">
+  <h2 class="section-title">100 reasons why I love you</h2>
+  <p class="subtitle">Not because you have to earn my love. Just because there are a hundred little things — and a million more — that make you you.</p>
+  <div class="promise">Mero mutu, <strong>you are not in a competition with anybody.</strong> I don't want a different girl or a “better” version of you. I want to keep getting to know the real you — the girl with her own thoughts, dreams, moods, jokes and beautiful little ways of seeing the world. I choose you because you are you. ♡</div>
+  <div class="grid" id="list"></div>
+ </div>
+</section>
+<section class="end">
+ <div class="end-card">
+  <div class="flower">💗🌸💗</div>
+  <h2>And one last thing...</h2>
+  <p>Even if I wrote a thousand reasons, I still couldn't fit everything into a website. I love the big things about you, but I also love the tiny things you probably don't even notice about yourself.</p>
+  <p>On days when your mind is being unkind to you, please come back here and remember: you are loved without needing to prove anything. You can talk to me when you're ready, take your time when you need it, and always be yourself around me.</p>
+  <p class="script">You are my person, my favourite hello, and the girl I want beside me for all the little adventures ahead.</p>
+  <p class="signature">I love youuu, mero budiiii. Always cheering for you. ♡</p>
+  <div class="flower">🌷🦋🌷</div>
+  <button onclick="window.scrollTo({top:0,behavior:'smooth'})">Read it again ♡</button>
+ </div>
+</section>
+<footer>made with love ♡</footer>
+</main>
+<script>
+const reasons = [
+"Your smile — it makes an ordinary moment feel special.",
+"Your laugh, especially when you can't stop laughing.",
+"Your voice and the comfort I find in hearing it.",
+"Your personality, because nobody is quite like you.",
+"The way you make little moments memorable.",
+"Your random jokes that catch me off guard.",
+"Your honesty, even when something is difficult to say.",
+"Your kindness towards the people you care about.",
+"Your confidence when you let yourself shine.",
+"Your creativity and the way your mind works.",
+"Your curiosity and all the questions you ask.",
+"Your courage when things feel difficult.",
+"Your patience, even when I'm being a little annoying.",
+"Your thoughtful compliments that stay with me.",
+"Your silly side that makes everything more fun.",
+"Your serious side and how much you care.",
+"Your dreams and the way you imagine your future.",
+"Your determination when something matters to you.",
+"Your ability to make me feel heard.",
+"Your little expressions that I have come to know.",
+"Your stories, even the most random ones.",
+"Your perspective — you help me see things differently.",
+"Your effort, including the things nobody else notices.",
+"Your warmth and the care you show.",
+"Your independence and your own beautiful world.",
+"Your passion for the things you love.",
+"Your playful teasing.",
+"Your softness, which is a strength, not a weakness.",
+"Your forgiveness and willingness to understand.",
+"Your ability to make a simple day feel brighter.",
+"Your curiosity about the world.",
+"Your loyalty to the people close to you.",
+"Your thoughtful messages.",
+"Your good-morning and good-night energy.",
+"Your little habits that make you unmistakably you.",
+"Your excitement when you talk about something you love.",
+"Your way of finding humour in random things.",
+"Your compassion when someone needs it.",
+"Your willingness to keep learning and growing.",
+"Your opinions and the way you stand by them.",
+"Your respect for other people.",
+"Your imagination.",
+"Your silly nicknames for me.",
+"Your determination to do your best.",
+"Your ability to be gentle and strong at once.",
+"Your openness when you feel ready to share.",
+"Your individuality — you never need to be anyone else.",
+"Your thoughtful advice.",
+"Your enthusiasm for new experiences.",
+"Your little celebrations of small wins.",
+"Your ability to make me laugh from miles away.",
+"Your trust, which I never take for granted.",
+"Your sweet way of showing affection.",
+"Your excitement over the things that make you happy.",
+"Your resilience through complicated days.",
+"Your ambition and the goals you set.",
+"Your calm moments.",
+"Your chaotic, funny moments too.",
+"Your beautiful way of caring.",
+"Your willingness to apologise and make things right.",
+"Your curiosity about my day.",
+"Your support when I need encouragement.",
+"Your honesty about how you feel.",
+"Your unique sense of humour.",
+"Your thoughtful little gestures.",
+"Your voice notes and the stories inside them.",
+"Your ability to be completely yourself.",
+"Your laugh at your own jokes.",
+"Your love for the people who matter to you.",
+"Your dreams, hopes and plans for tomorrow.",
+"Your ability to make me feel appreciated.",
+"Your patience with my overthinking.",
+"Your strength to speak up for yourself.",
+"Your excitement when we make plans.",
+"Your random updates about your day.",
+"Your little reactions that make me smile.",
+"Your way of turning boring conversations into fun ones.",
+"Your willingness to understand me.",
+"Your thoughtful questions.",
+"Your beautiful, one-of-a-kind energy.",
+"Your ability to make me feel at home in a conversation.",
+"Your courage to try again.",
+"Your softness on days when the world feels loud.",
+"Your big heart.",
+"Your sense of adventure.",
+"Your ability to make me proud just by being yourself.",
+"Your effort to make the people you love feel special.",
+"Your dreams for the life you want to build.",
+"Your beautiful imperfections — they make you human, not less lovable.",
+"Your presence, even when we aren't saying much.",
+"Your love, in all the little ways you show it.",
+"Your individuality and everything that makes you different.",
+"Your friendship, not just your girlfriend side.",
+"Your ability to make me look forward to tomorrow.",
+"Your beautiful mind.",
+"Your kindness to yourself as you keep learning it.",
+"Your existence in this big world.",
+"And simply because you're you — my favourite girl to choose, every day."
+];
+const list=document.getElementById('list');
+reasons.forEach((reason,i)=>{
+ const card=document.createElement('div');card.className='reason';
+ const n=document.createElement('span');n.className='num';n.textContent=i+1;
+ const t=document.createElement('span');t.textContent=reason;
+ card.append(n,t);list.append(card);
+});
+const hearts=document.getElementById('hearts');
+for(let i=0;i<24;i++){const h=document.createElement('div');h.className='heart';h.textContent=['♡','♥','✿'][i%3];h.style.left=(Math.random()*100)+'%';h.style.animationDuration=(10+Math.random()*13)+'s';h.style.animationDelay=(-Math.random()*20)+'s';h.style.fontSize=(14+Math.random()*22)+'px';hearts.append(h);}
+</script>
+</body>
+</html>
